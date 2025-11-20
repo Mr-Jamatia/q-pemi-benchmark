@@ -1,4 +1,4 @@
-ø# src/experiments/run_smoke.py
+# src/experiments/run_smoke.py
 """
 CI-safe smoke runner for the Q-PEMI benchmark repo.
 Runs a lightweight, deterministic proxy encoder on sklearn digits
@@ -40,7 +40,7 @@ def extract_patches(image, patch_size=4):
         for j in range(0, H, patch_size):
             p = image[i:i+patch_size, j:j+patch_size].reshape(-1)
             patches.append(p)
-    return np.stack(p)
+    return np.stack(patches)
 
 def image_to_embedding_proxy(image, encoder_fn, n_qubits=4):
     patches = extract_patches(image, patch_size=4)
